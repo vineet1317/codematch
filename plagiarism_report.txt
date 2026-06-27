@@ -1,0 +1,21 @@
+=================================================================
+             CODEMATCH — PLAGIARISM DETECTION REPORT             
+=================================================================
+  Folder   : D:\coding\codematch\submissions
+  Threshold: 60.0%  |  Files: 3  |  Pairs: 3  |  Time: 0.00s
+  Run at   : 2026-06-06 15:53:39
+-----------------------------------------------------------------
+
+  No suspicious pairs found (threshold = 60.0%).
+
+  CLEAN PAIRS (similarity < 60.0%)
+  ---------------------------------------------------------------
+  File A                     File B                      Sim %
+  ---------------------------------------------------------------
+  student1.cpp               student2.cpp                11.2%
+  student1.cpp               student3.cpp                 9.7%
+  student2.cpp               student3.cpp                 5.2%
+  ---------------------------------------------------------------
+
+  SUMMARY: 0 flagged / 3 clean / 3 total pairs
+=================================================================
